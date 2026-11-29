@@ -1805,6 +1805,8 @@ button {
 .legal-toc {
   position: sticky;
   top: 110px;
+  max-height: calc(100vh - 130px);
+  overflow-y: auto;
 }
 
 .legal-toc nav {
@@ -2134,6 +2136,8 @@ button {
 
   .legal-toc {
     position: static;
+    max-height: none;
+    overflow-y: visible;
   }
 
   .footer-top {
